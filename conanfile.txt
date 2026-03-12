@@ -1,0 +1,10 @@
+[requires]
+mariadb-connector-c/3.4.3
+
+[generators]
+CMakeDeps
+CMakeToolchain
+
+[options]
+mariadb-connector-c/*:shared=False
+mariadb-connector-c/*:with_curl=False
